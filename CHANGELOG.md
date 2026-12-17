@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/RIVM-bioinformatics/apollo-variant-typing/compare/v0.3.0...v0.3.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* add dependencies for pip installation ([e2d894f](https://github.com/RIVM-bioinformatics/apollo-variant-typing/commit/e2d894f1a9acbfc04fb856d5680128d3320a1763))
+
 ## [0.3.0](https://github.com/RIVM-bioinformatics/apollo-variant-typing/compare/v0.2.4...v0.3.0) (2025-07-17)
 
 
