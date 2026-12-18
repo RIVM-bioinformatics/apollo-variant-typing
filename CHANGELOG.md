@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/RIVM-bioinformatics/apollo-variant-typing/compare/v0.3.1...v0.3.2) (2026-12-18)
+
+
+### Documentation
+
+* change instructions for mamba environment setup ([41a6f7e](https://github.com/RIVM-bioinformatics/apollo-variant-typing/commit/41a6f7e93278e0fd0c15a43e7cf0e80fc26242d8))
+
 ## [0.3.1](https://github.com/RIVM-bioinformatics/apollo-variant-typing/compare/v0.3.0...v0.3.1) (2026-12-17)
 
 
