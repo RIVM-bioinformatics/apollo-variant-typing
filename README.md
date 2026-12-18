@@ -36,12 +36,12 @@ The pipeline uses the following tools:
 git clone https://github.com/RIVM-bioinformatics/apollo-variant-typing.git
 cd apollo-variant-typing
 ```
-2. Create & activate mamba environment.
+2. Create mamba environment.
 ```
-mamba env update -f envs/apollo_variant_typing.yaml
+mamba env create -f envs/apollo_variant_typing.yaml
 ```
 
-3. Create & activate apollo environment.
+3. Activate apollo environment.
 ```
 conda activate apollo_variant_typing
 ```
